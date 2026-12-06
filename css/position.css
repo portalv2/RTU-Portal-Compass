@@ -12,5 +12,12 @@ nav {
   position: fixed;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+  align-items: flex-start;
+  overflow-y: auto;
+}
+#studserv {
+  align-items: center;
+   justify-content: space-between;
+  
 }

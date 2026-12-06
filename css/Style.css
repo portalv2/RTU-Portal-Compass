@@ -25,18 +25,18 @@ body {
 
 
 .hov:hover {
-  background-color: #1d4ed8;
+  background-color: #305CDE;
   color: #ffff;
 }
 
 .hov[aria-current="page"] {
-  background-color: #1d4ed8;
+  background-color: #305CDE;
   color: #ffff;
 }
 
 .hov:active {
   transform: scale(0.98);
-  background-color: #1d4ed8;
+  background-color: #305CDE;
   color: #ffff;
 }
 
@@ -58,12 +58,14 @@ nav p {
   line-height: 1.2;
 }
 
+
 html body {
   background-color: #d8d8d8;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 body.profile-page {
-  background-color: #d8d8d8;
+  background-color: #ebe8e8;
   color: #1c2a38;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
@@ -80,6 +82,13 @@ body.profile-page {
   width: min(100%, 980px);
   padding: 24px;
   box-sizing: border-box;
+}
+
+.profile-layout > h3 {
+  grid-column: 1 / -1;
+  margin: 0 0 2px;
+  color: #1c2a38;
+  font-size: 20px;
 }
 
 .profile-card {
@@ -103,8 +112,8 @@ body.profile-page {
   height: 68px;
   margin: 0 auto 12px;
   border-radius: 50%;
-  background: #d9f5ee;
-  color: #006a59;
+  background: #e8efff;
+  color: #305CDE;
   font-size: 20px;
   font-weight: 650;
 }
@@ -126,8 +135,8 @@ body.profile-page {
   margin: 0;
   padding: 6px 10px;
   border-radius: 20px;
-  background: #d9f5ee;
-  color: #006a59;
+  background: #e8efff;
+  color: #305CDE;
   font-size: 10px;
 }
 
@@ -145,8 +154,8 @@ body.profile-page {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #22a06b;
-  box-shadow: 0 0 0 3px #e2f5eb;
+  background: #305CDE;
+  box-shadow: 0 0 0 3px #e8efff;
 }
 
 .profile-divider {
@@ -189,6 +198,16 @@ body.profile-page {
   padding: 0 20px 16px;
 }
 
+.profile-status {
+  margin: 16px 0 0;
+  color: #607184;
+  font-size: 11px;
+}
+
+.profile-status-error {
+  color: #b42318;
+}
+
 .profile-tabs {
   display: flex;
   gap: 20px;
@@ -208,7 +227,7 @@ body.profile-page {
 }
 
 .profile-tab[aria-selected="true"] {
-  color: #006a59;
+  color: #305CDE;
   font-weight: 700;
 }
 
@@ -218,7 +237,7 @@ body.profile-page {
   bottom: -1px;
   left: 0;
   height: 2px;
-  background: #00745e;
+  background: #305CDE;
   content: "";
 }
 
