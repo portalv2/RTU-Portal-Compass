@@ -12,6 +12,15 @@ function displayValue(value) {
   return value == null || String(value).trim() === "" ? "—" : String(value);
 }
 
+const academicColumns = {
+  college: "College",
+  program: "Program",
+  "year level": "Year_Level&Status",
+  "enrollment status": "Enrollment_Status",
+  "enrolled term": "Enrolled_Term",
+  block: "Block_Enrollment_Status",
+};
+
 async function loadProfile() {
   try {
     const { data: userData, error: userError } = await supabase.auth.getUser();
@@ -51,12 +60,39 @@ async function loadProfile() {
       : fullName.split(/\s+/).slice(0, 2).map((part) => part[0]).join("").toUpperCase();
     document.querySelector(".profile-avatar").textContent = initials;
 
-    status.hidden = true;
+    const { data: academicDetails, error: academicError } = await supabase
+      .from("Academic_Details")
+      .select("*")
+      .eq("Email_Address", userData.user.email)
+      .maybeSingle();
+
+    if (academicError) {
+      throw academicError;
+    }
+
+    if (!academicDetails) {
+      showStatus("No academic record was found for this signed-in account.", true);
+    }
+
+    if (academicDetails) {
+      document.querySelectorAll("[data-academic-field]").forEach((element) => {
+        const field = element.getAttribute("data-academic-field");
+        element.textContent = displayValue(academicDetails[academicColumns[field]]);
+      });
+
+      document.querySelector('[data-academic-summary="year-level-status"]').textContent =
+        displayValue(academicDetails["Year_Level&Status"]);
+      document.querySelector('[data-academic-summary="block-enrollment-status"]').textContent =
+        displayValue(academicDetails["Block_Enrollment_Status"]);
+      status.hidden = true;
+    }
   } catch (error) {
+    const errorMessage =
+      typeof error?.message === "string" && error.message.trim()
+        ? error.message
+        : "Please try again.";
     showStatus(
-      error instanceof Error
-        ? `Could not load your profile: ${error.message}`
-        : "Could not load your profile. Please try again.",
+      `Could not load your profile: ${errorMessage}`,
       true,
     );
   }

@@ -1,11 +1,11 @@
 <html>
     <head>
         <Title>RTU PORTAL V2</Title>
-         <link rel = "stylesheet" href = "Style.css"> 
-         <link rel = "stylesheet" href = "position.css"> 
-        <script src = "but_status.js" defer></script>
-        <script src="profile-tabs.js" defer></script>
-        <script type="module" src="profile-data.js"></script>
+         <link rel = "stylesheet" href = "../css/Style.css">
+         <link rel = "stylesheet" href = "../css/position.css">
+        <script src = "../javascript/but_status.js" defer></script>
+        <script src="../javascript/profile-tabs.js" defer></script>
+        <script type="module" src="../javascript/profile-data.js"></script>
         <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     </head>
     <body class="profile-page">
@@ -35,7 +35,7 @@
             <aside class="profile-summary profile-card" aria-label="Student summary">
                 <div class="profile-avatar" aria-hidden="true">ST</div>
                 <h2 class="profile-name" data-profile-field="Full Name">Student Name</h2>
-                <p class="profile-program">—</p>
+                <p class="profile-program" data-academic-field="program">—</p>
                 <p class="profile-student-number" data-profile-field="Student Number">Student number</p>
                 <p class="profile-campus"><span class="status-dot"></span>Pasig Campus</p>
 
@@ -44,19 +44,19 @@
                 <dl class="summary-fields">
                     <div>
                         <dt>College</dt>
-                        <dd>—</dd>
+                        <dd data-academic-field="college">—</dd>
                     </div>
                     <div>
                         <dt>Year level / status</dt>
-                        <dd>—</dd>
+                        <dd data-academic-summary="year-level-status">—</dd>
                     </div>
                     <div>
                         <dt>Enrolled term</dt>
-                        <dd>—</dd>
+                        <dd data-academic-field="enrolled term">—</dd>
                     </div>
                     <div>
                         <dt>Block / enrollment status</dt>
-                        <dd>—</dd>
+                        <dd data-academic-summary="block-enrollment-status">—</dd>
                     </div>
                 </dl>
             </aside>
@@ -111,27 +111,27 @@
                     <dl class="detail-fields">
                         <div>
                             <dt>College</dt>
-                            <dd>—</dd>
+                            <dd data-academic-field="college">—</dd>
                         </div>
                         <div>
                             <dt>Program</dt>
-                            <dd>—</dd>
+                            <dd data-academic-field="program">—</dd>
                         </div>
                         <div>
                             <dt>Year level</dt>
-                            <dd>—</dd>
+                            <dd data-academic-field="year level">—</dd>
                         </div>
                         <div>
                             <dt>Enrollment status</dt>
-                            <dd>—</dd>
+                            <dd data-academic-field="enrollment status">—</dd>
                         </div>
                         <div>
                             <dt>Enrolled term</dt>
-                            <dd>—</dd>
+                            <dd data-academic-field="enrolled term">—</dd>
                         </div>
                         <div>
                             <dt>Block</dt>
-                            <dd>—</dd>
+                            <dd data-academic-field="block">—</dd>
                         </div>
                     </dl>
                 </section>
