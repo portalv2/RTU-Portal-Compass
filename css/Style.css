@@ -16,6 +16,48 @@
   margin: 0;
 }
 
+.sidebar-actions {
+  margin-top: auto;
+  width: 100%;
+}
+
+.logout-button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.contact-page {
+  grid-column: 2;
+  grid-row: 2;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.contact-card {
+  box-sizing: border-box;
+  width: min(100%, 520px);
+  padding: 28px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.contact-card h3 {
+  margin: 0 0 12px;
+  color: #111827;
+  font-size: 20px;
+}
+
+.contact-card a {
+  color: #305CDE;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
 body {
   margin: 0;
   display: grid;
