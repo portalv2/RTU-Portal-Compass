@@ -294,3 +294,119 @@ body.profile-page {
     grid-column: auto;
   }
 }
+/* ONLINE CLEARANCE GUIDE */
+
+.clearance-guide {
+    grid-column: 2;
+    grid-row: 1;
+    width: 85%;
+    max-width: 1000px;
+    justify-self: center;
+    align-self: start;
+    padding: 35px 20px;
+    box-sizing: border-box;
+    color: #26352d;
+}
+
+.clearance-guide > h1 {
+    font-size: 30px;
+    color: #305CDE;
+    margin-bottom: 12px;
+}
+
+.clearance-guide > p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* STEP BOXES */
+
+.guide-step {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 0;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #305CDE;
+}
+
+.guide-step summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.guide-step summary::-webkit-details-marker {
+    display: none;
+}
+
+.step-heading h2 {
+    font-size: 19px;
+    color: #305CDE;
+    margin: 0 0 8px;
+}
+
+.step-heading p {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+}
+
+.step-arrow {
+    font-size: 24px;
+    transition: transform 0.2s ease;
+}
+
+.guide-step[open] .step-arrow {
+    transform: rotate(90deg);
+}
+
+/* EXPANDED STEP CONTENT */
+
+.step-content {
+    padding: 0 22px 22px;
+}
+
+.step-content img {
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.step-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.guide-note {
+    color: #777;
+    font-size: 12px !important;
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 768px) {
+    .clearance-guide {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    .clearance-guide > h1 {
+        font-size: 24px;
+    }
+
+    .guide-step summary {
+        padding: 18px;
+    }
+
+    .step-content {
+        padding: 0 18px 18px;
+    }
+}
