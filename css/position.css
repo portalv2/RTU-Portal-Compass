@@ -79,6 +79,24 @@ nav {
   transition: opacity 0.15s ease, transform 0.15s ease;
 }
 
+.guide-section {
+  margin: 30px 0 20px;
+}
+
+.guide-section-label {
+  margin: 0 0 6px;
+  color: #305CDE;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.guide-section-description {
+  margin: 0;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
 .guide-heading.tooltip-open .guide-tooltip {
   opacity: 1;
   visibility: visible;
