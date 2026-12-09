@@ -28,7 +28,7 @@ nav {
   grid-row: 1;
   height: 78px;
   background: #ffffff;
-  border-bottom: 1px solid #d1d5db;
+  border-bottom: 2px solid #efe1b2;
   box-sizing: border-box;
   padding: 14px 100px;
   z-index: 2;
@@ -57,6 +57,12 @@ nav {
   color: #374151;
   font: 700 14px/20px system-ui, sans-serif;
   cursor: help;
+}
+
+.guide-help:hover,
+.guide-help:focus-visible {
+  border-color: #c9ab55;
+  background: #fffaf0;
 }
 
 .guide-tooltip {

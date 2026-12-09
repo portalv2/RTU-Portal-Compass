@@ -16,6 +16,10 @@
   margin: 0;
 }
 
+.hov .material-icons {
+  color: #c9ab55;
+}
+
 .sidebar-actions {
   margin-top: auto;
   width: 100%;
@@ -31,6 +35,8 @@
   grid-row: 2;
   display: grid;
   place-items: center;
+  min-height: calc(100vh - 78px);
+  min-height: calc(100dvh - 78px);
   padding: 32px;
   box-sizing: border-box;
 }
@@ -38,12 +44,32 @@
 .contact-card {
   box-sizing: border-box;
   width: min(100%, 520px);
+  justify-self: center;
   padding: 28px;
   border: 1px solid #d1d5db;
   border-radius: 12px;
   background: #ffffff;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   text-align: center;
+}
+
+.office-emails {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.office-emails h3 {
+  margin: 0 0 8px;
+  color: #111827;
+  font-size: 18px;
+}
+
+.office-emails a {
+  color: #305CDE;
+  font-size: 15px;
+  overflow-wrap: anywhere;
 }
 
 .contact-card h3 {
@@ -579,6 +605,8 @@ body.menu-open {
     grid-column: 1;
     grid-row: 2;
     width: 100%;
+    min-height: calc(100vh - 68px);
+    min-height: calc(100dvh - 68px);
     padding: 16px;
   }
 
@@ -644,6 +672,10 @@ body.menu-open {
     margin-bottom: 20px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     border-left: 5px solid #305CDE;
+}
+
+.guide-step[open] {
+    border-left-color: #d5c27e;
 }
 
 .guide-step summary {
