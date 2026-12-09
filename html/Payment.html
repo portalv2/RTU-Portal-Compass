@@ -1,14 +1,16 @@
 <html>
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <Title>RTU PORTAL V2</Title>
          <link rel = "stylesheet" href = "../css/Style.css">
          <link rel = "stylesheet" href = "../css/position.css">
         <script src = "../javascript/but_status.js" defer></script>
+        <script src="../javascript/mobile-nav.js" defer></script>
         <script type="module" src="../javascript/logout.js"></script>
         <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     </head>
     <body>
-        <nav>
+        <nav id="sidebar">
         <h1><img id = "logo" src="Logo.png" width="60" height="60" alt="RTU Logo">
      <span>RTU Portal Compass<small>Student portal guide</small></span></h1>
         <h3 id = "studserv">YOUR GUIDE</h3>
@@ -35,6 +37,9 @@
 
         <header class="guide-heading">
             <div class="guide-heading-title">
+                <button class="mobile-nav-toggle" id="menuButton" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+                    <span class="material-icons" aria-hidden="true">menu</span>
+                </button>
                 <h2>Payment Report</h2>
                 <button class="guide-help" type="button" aria-label="About the portal guide" aria-expanded="false">?</button>
             </div>
@@ -42,5 +47,6 @@
                 The portal guide helps you understand campus tools and where to find them.
             </div>
         </header>
+        <div class="mobile-nav-overlay" id="overlay" aria-hidden="true"></div>
     </body>
 </html>

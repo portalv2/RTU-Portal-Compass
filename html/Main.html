@@ -1,13 +1,18 @@
 <html>
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <Title>RTU PORTAL V2</Title>
-         <link rel = "stylesheet" href = "../css/Style.css">
          <link rel = "stylesheet" href = "../css/position.css">
+         <link rel = "stylesheet" href = "../css/Style.css">
         <script src = "../javascript/but_status.js" defer></script>
+        <script src = "../javascript/mobile-nav.js" defer></script>
         <script type="module" src="../javascript/logout.js"></script>
         <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     </head>
-    <body>
+    <body class="main-page">
+        <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
         <nav>
         <h1><img id = "logo" src="Logo.png" width="60" height="60" alt="RTU Logo">
      <span>RTU Portal Compass<small>Student portal guide</small></span></h1>
@@ -32,9 +37,14 @@
             <button type="button" id="logout-button" class="hov logout-button"><span class="material-icons">logout</span>Log Out</button>
         </div>
         </nav>
+        </aside>
 
+        <section class="workspace">
         <header class="guide-heading">
             <div class="guide-heading-title">
+                <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+                    <span class="material-icons" aria-hidden="true">menu</span>
+                </button>
                 <h2>Student Services</h2>
                 <button class="guide-help" type="button" aria-label="About the portal guide" aria-expanded="false">?</button>
             </div>
@@ -42,5 +52,8 @@
                 The portal guide helps you understand campus tools and where to find them.
             </div>
         </header>
+        </section>
+        <div class="overlay mobile-nav-overlay" id="overlay" aria-hidden="true"></div>
+        </div>
     </body>
 </html>

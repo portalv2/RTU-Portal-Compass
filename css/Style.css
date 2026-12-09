@@ -352,6 +352,263 @@ body.profile-page {
     grid-column: auto;
   }
 }
+
+.main-page {
+  display: block;
+  min-height: 100vh;
+}
+
+.main-page .app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-page .sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex: 0 0 320px;
+  flex-direction: column;
+  width: 320px;
+  height: 100vh;
+  background: #ffffff;
+  z-index: 20;
+}
+
+.main-page .sidebar nav {
+  position: static;
+  flex: 1;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+}
+
+.main-page .workspace {
+  flex: 1;
+  min-width: 0;
+}
+
+.main-page .guide-heading {
+  display: flex;
+  align-items: center;
+  height: 78px;
+  padding: 14px 100px;
+}
+
+.main-page .guide-heading-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 50px;
+}
+
+.main-page .menu-button {
+  display: none;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #374151;
+}
+
+.main-page .menu-button .material-icons {
+  font-size: 24px;
+}
+
+.mobile-nav-toggle {
+  display: none;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #374151;
+}
+
+.mobile-nav-toggle .material-icons {
+  font-size: 24px;
+}
+
+.main-page .overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.24);
+  z-index: 18;
+}
+
+.mobile-nav-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.24);
+  z-index: 18;
+}
+
+.mobile-nav-overlay.show {
+  display: block;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+@media (max-width: 980px) {
+  .main-page .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: min(320px, 88vw);
+    height: 100vh;
+    height: 100dvh;
+    flex-basis: min(320px, 88vw);
+    transform: translateX(-105%);
+    visibility: hidden;
+    transition: transform 0.25s ease, visibility 0s linear 0.25s;
+    box-shadow: 12px 0 30px rgba(0, 0, 0, 0.12);
+  }
+
+  .main-page .sidebar.open {
+    transform: translateX(0);
+    visibility: visible;
+    transition: transform 0.25s ease;
+  }
+
+  .main-page .guide-heading {
+    padding: 14px 24px;
+  }
+
+  .main-page .menu-button {
+    display: grid;
+  }
+
+  .main-page .overlay.show {
+    display: block;
+  }
+
+  body:not(.main-page) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body:not(.main-page) > nav#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: min(320px, 88vw);
+    height: 100vh;
+    height: 100dvh;
+    transform: translateX(-105%);
+    visibility: hidden;
+    transition: transform 0.25s ease, visibility 0s linear 0.25s;
+    box-shadow: 12px 0 30px rgba(0, 0, 0, 0.12);
+    z-index: 20;
+  }
+
+  body:not(.main-page) > nav#sidebar.open {
+    transform: translateX(0);
+    visibility: visible;
+    transition: transform 0.25s ease;
+  }
+
+  body:not(.main-page) > .guide-heading {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 68px;
+    padding: 10px 16px;
+  }
+
+  body:not(.main-page) > main {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    min-width: 0;
+  }
+
+  body:not(.main-page) .guide-heading-title {
+    width: 100%;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  body:not(.main-page) .guide-heading h2 {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: clamp(16px, 5vw, 20px);
+  }
+
+  body:not(.main-page) .guide-heading .guide-tooltip,
+  .main-page .guide-tooltip {
+    top: calc(100% + 8px);
+    right: 12px;
+    left: auto;
+    width: min(245px, calc(100vw - 24px));
+  }
+
+  body:not(.main-page) .mobile-nav-toggle {
+    display: grid;
+  }
+
+  body:not(.main-page) .hov {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  body:not(.main-page) .clearance-guide {
+    width: 100%;
+    padding: 25px 15px;
+  }
+
+  body:not(.main-page) .profile-layout {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: stretch;
+    align-self: start;
+    width: 100%;
+    padding: 16px;
+  }
+
+  body:not(.main-page) .contact-page {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    padding: 16px;
+  }
+
+  .main-page.menu-open {
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 760px) {
+  .main-page .sidebar nav {
+    padding-top: calc(12px + env(safe-area-inset-top, 0px));
+    padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .main-page .guide-heading {
+    padding-right: 16px;
+    padding-left: 12px;
+  }
+
+  .main-page .guide-heading-title {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .main-page .guide-heading h2 {
+    flex: 1;
+    min-width: 0;
+    font-size: 20px;
+  }
+}
 /* ONLINE CLEARANCE GUIDE */
 
 .clearance-guide {
