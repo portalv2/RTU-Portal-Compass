@@ -1,17 +1,20 @@
 <html>
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <Title>RTU PORTAL V2</Title>
          <link rel = "stylesheet" href = "../css/Style.css">
          <link rel = "stylesheet" href = "../css/position.css">
         <script src = "../javascript/but_status.js" defer></script>
+        <script src="../javascript/mobile-nav.js" defer></script>
+        <script type="module" src="../javascript/logout.js"></script>
         <script src="../javascript/profile-tabs.js" defer></script>
         <script type="module" src="../javascript/profile-data.js"></script>
         <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     </head>
     <body class="profile-page">
-        <nav>
+        <nav id="sidebar">
         <h1><img id = "logo" src="Logo.png" width="60" height="60" alt="RTU Logo">
-     <span>Portal Compass<small>Student portal guide</small></span></h1>
+     <span>RTU Portal Compass<small>Student portal guide</small></span></h1>
         <h3 id = "studserv">YOUR GUIDE</h3>
         <br>
         <p>Accounts Receivable</p>
@@ -28,10 +31,17 @@
         <a href = "My_Profile.html" id= "profile" class = "hov" ><span class="material-icons">manage_accounts</span>Profile</a> 
         <a href = "Change_Password.html" id= "changepass" class = "hov" ><span class="material-icons">security</span>Change Own Password</a>
 
+        <div class="sidebar-actions">
+            <a href="Contact_Us.html" id="contact" class="hov"><span class="material-icons">contact_support</span>Contact Us</a>
+            <button type="button" id="logout-button" class="hov logout-button"><span class="material-icons">logout</span>Log Out</button>
+        </div>
         </nav>
 
         <header class="guide-heading">
             <div class="guide-heading-title">
+                <button class="mobile-nav-toggle" id="menuButton" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+                    <span class="material-icons" aria-hidden="true">menu</span>
+                </button>
                 <h2>My Profile</h2>
                 <button class="guide-help" type="button" aria-label="About the portal guide" aria-expanded="false">?</button>
             </div>
@@ -39,6 +49,7 @@
                 The portal guide helps you understand campus tools and where to find them.
             </div>
         </header>
+        <div class="mobile-nav-overlay" id="overlay" aria-hidden="true"></div>
         
         <main class="profile-layout">
             <h3>My Profile</h3>
