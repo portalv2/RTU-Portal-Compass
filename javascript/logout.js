@@ -12,7 +12,7 @@ logoutButton?.addEventListener("click", async () => {
       throw error;
     }
 
-    window.location.replace("Sign_in.html");
+    window.location.replace("../index.html");
   } catch (error) {
     console.error("Sign-out failed:", error);
     window.alert(

@@ -30,7 +30,7 @@ async function loadProfile() {
     }
 
     if (!userData.user?.email) {
-      window.location.replace("Sign_in.html");
+      window.location.replace("../index.html");
       return;
     }
 

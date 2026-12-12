@@ -20,7 +20,7 @@ form.addEventListener("submit", async (event) => {
       throw error;
     }
 
-    window.location.assign("MainPage.html");
+    window.location.assign("html/MainPage.html");
   } catch (error) {
     message.textContent =
       error instanceof Error ? error.message : "Sign-in failed. Please try again.";
