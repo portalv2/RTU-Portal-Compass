@@ -6,28 +6,27 @@
          <link rel="stylesheet" href="../css/position.css"> 
         <script src="../javascript/but_status.js" defer></script>
         <script src="../javascript/mobile-nav.js" defer></script>
+        <script src="../javascript/theme.js" defer></script>
         <script type="module" src="../javascript/logout.js"></script>
         <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     </head>
     <body>
         <nav id="sidebar">
         <h1><img id = "logo" src="Logo.png" width="60" height="60" alt="RTU Logo">
-     <span>RTU Portal Compass<small>Student portal guide</small></span></h1>
-        <h3 id = "studserv">YOUR GUIDE</h3>
-        <br>
+     <span>RTU Portal Compass<small id="studserv">YOUR GUIDE</small></span></h1>
         <p>Accounts Receivable</p>
-        <a href = "Payment.html" id= "payment" class = "hov" ><span class="material-icons">home</span>Payment Report</a> 
+        <a href = "Payment.html" id= "payment" class = "hov" ><span class="material-icons">receipt_long</span>Payment Report</a>
 
         <p>Enrollment Support</p>
-        <a href = "Enrollment.html" id = "enroll" class = "hov" ><span class="material-icons">assignment</span>Enrollment / Registration</a> 
+        <a href = "Enrollment.html" id = "enroll" class = "hov" ><span class="material-icons">school</span>Enrollment / Registration</a>
 
         <p>Student Services</p>
-        <a href = "Individual_Evaluation.html" id= "indiv_rep" class = "hov" ><span class="material-icons">today</span>Individual Evaluation Report</a> 
-        <a href = "Online_Clearance.html" id= "clearance" class = "hov" ><span class="material-icons">doorbell</span>Online Clearance Request</a> 
+        <a href = "Individual_Evaluation.html" id= "indiv_rep" class = "hov" ><span class="material-icons">assessment</span>Individual Evaluation Report</a>
+        <a href = "Online_Clearance.html" id= "clearance" class = "hov" ><span class="material-icons">verified_user</span>Online Clearance Request</a>
 
         <p>Utilities</p>
-        <a href = "My_Profile.html" id= "profile" class = "hov" ><span class="material-icons">manage_accounts</span>Profile</a> 
-        <a href = "Change_Password.html" id= "changepass" class = "hov" ><span class="material-icons">security</span>Change Own Password</a>
+        <a href = "My_Profile.html" id= "profile" class = "hov" ><span class="material-icons">person</span>Profile</a>
+        <a href = "Change_Password.html" id= "changepass" class = "hov" ><span class="material-icons">lock_reset</span>Change Own Password</a>
 
         <div class="sidebar-actions">
             <a href="Contact_Us.html" id="contact" class="hov"><span class="material-icons">contact_support</span>Contact Us</a>
@@ -40,6 +39,7 @@
                 <button class="mobile-nav-toggle" id="menuButton" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
                     <span class="material-icons" aria-hidden="true">menu</span>
                 </button>
+                <span class="material-icons header-page-icon" aria-hidden="true">verified_user</span>
                 <h2>Online Clearance Request</h2>
                 <button class="guide-help" type="button" aria-label="About the portal guide" aria-expanded="false">?</button>
             </div>

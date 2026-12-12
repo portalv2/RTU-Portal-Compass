@@ -7,6 +7,7 @@
          <link rel = "stylesheet" href = "../css/Style.css">
         <script src = "../javascript/but_status.js" defer></script>
         <script src = "../javascript/mobile-nav.js" defer></script>
+        <script src = "../javascript/theme.js" defer></script>
         <script type="module" src="../javascript/logout.js"></script>
         <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     </head>
@@ -15,22 +16,20 @@
         <aside class="sidebar" id="sidebar">
         <nav>
         <h1><img id = "logo" src="Logo.png" width="60" height="60" alt="RTU Logo">
-     <span>RTU Portal Compass<small>Student portal guide</small></span></h1>
-        <h3 id = "studserv">YOUR GUIDE</h3>
-        <br>
+     <span>RTU Portal Compass<small id="studserv">YOUR GUIDE</small></span></h1>
         <p>Accounts Receivable</p>
-        <a href = "Payment.html" id= "payment" class = "hov" ><span class="material-icons">home</span>Payment Report</a> 
+        <a href = "Payment.html" id= "payment" class = "hov" ><span class="material-icons">receipt_long</span>Payment Report</a>
 
         <p>Enrollment Support</p>
-        <a href = "Enrollment.html" id = "enroll" class = "hov" ><span class="material-icons">assignment</span>Enrollment / Registration</a> 
+        <a href = "Enrollment.html" id = "enroll" class = "hov" ><span class="material-icons">school</span>Enrollment / Registration</a>
 
         <p>Student Services</p>
-        <a href = "Individual_Evaluation.html" id= "indiv_rep" class = "hov" ><span class="material-icons">today</span>Individual Evaluation Report</a> 
-        <a href = "Online_Clearance.html" id= "clearance" class = "hov" ><span class="material-icons">doorbell</span>Online Clearance Request</a> 
+        <a href = "Individual_Evaluation.html" id= "indiv_rep" class = "hov" ><span class="material-icons">assessment</span>Individual Evaluation Report</a>
+        <a href = "Online_Clearance.html" id= "clearance" class = "hov" ><span class="material-icons">verified_user</span>Online Clearance Request</a>
 
         <p>Utilities</p>
-        <a href = "My_Profile.html" id= "profile" class = "hov" ><span class="material-icons">manage_accounts</span>Profile</a> 
-        <a href = "Change_Password.html" id= "changepass" class = "hov" ><span class="material-icons">security</span>Change Own Password</a>
+        <a href = "My_Profile.html" id= "profile" class = "hov" ><span class="material-icons">person</span>Profile</a>
+        <a href = "Change_Password.html" id= "changepass" class = "hov" ><span class="material-icons">lock_reset</span>Change Own Password</a>
 
         <div class="sidebar-actions">
             <a href="Contact_Us.html" id="contact" class="hov"><span class="material-icons">contact_support</span>Contact Us</a>
@@ -45,6 +44,7 @@
                 <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
                     <span class="material-icons" aria-hidden="true">menu</span>
                 </button>
+                <span class="material-icons header-page-icon" aria-hidden="true">dashboard</span>
                 <h2>Student Services</h2>
                 <button class="guide-help" type="button" aria-label="About the portal guide" aria-expanded="false">?</button>
             </div>
@@ -52,6 +52,62 @@
                 The portal guide helps you understand campus tools and where to find them.
             </div>
         </header>
+        <main class="dashboard-content">
+            <p class="dashboard-eyebrow">RTU PORTAL COMPASS</p>
+            <h1>Student Services</h1>
+            <p class="dashboard-intro">Find clear, step-by-step guidance for the services you use throughout the school year.</p>
+
+            <section class="dashboard-welcome" aria-labelledby="dashboard-welcome-title">
+                <div>
+                    <p class="dashboard-welcome-label">YOUR CAMPUS GUIDE</p>
+                    <h2 id="dashboard-welcome-title">A clearer path through every student service.</h2>
+                    <p>Choose a guide to get started. Each one walks you through the process at your own pace.</p>
+                </div>
+                <span class="material-icons dashboard-welcome-icon" aria-hidden="true">school</span>
+            </section>
+
+            <section class="dashboard-guides" aria-labelledby="dashboard-guides-title">
+                <div class="dashboard-section-heading">
+                    <div>
+                        <h2 id="dashboard-guides-title">Explore student guides</h2>
+                        <p>Choose a topic to view its instructions.</p>
+                    </div>
+                    <span>6 guides</span>
+                </div>
+                <div class="dashboard-grid">
+                    <a class="dashboard-card" href="Payment.html">
+                        <span class="material-icons" aria-hidden="true">receipt_long</span>
+                        <span><strong>Payment Report</strong><small>Review payments and book purchase steps</small></span>
+                        <span class="dashboard-card-arrow" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a class="dashboard-card" href="Enrollment.html">
+                        <span class="material-icons" aria-hidden="true">school</span>
+                        <span><strong>Enrollment &amp; Registration</strong><small>Follow the enrollment process</small></span>
+                        <span class="dashboard-card-arrow" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a class="dashboard-card" href="Individual_Evaluation.html">
+                        <span class="material-icons" aria-hidden="true">assessment</span>
+                        <span><strong>Individual Evaluation</strong><small>Understand your evaluation report</small></span>
+                        <span class="dashboard-card-arrow" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a class="dashboard-card" href="Online_Clearance.html">
+                        <span class="material-icons" aria-hidden="true">verified_user</span>
+                        <span><strong>Online Clearance</strong><small>See how to request clearance</small></span>
+                        <span class="dashboard-card-arrow" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a class="dashboard-card" href="My_Profile.html">
+                        <span class="material-icons" aria-hidden="true">account_circle</span>
+                        <span><strong>My Profile</strong><small>Review your student information</small></span>
+                        <span class="dashboard-card-arrow" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a class="dashboard-card" href="Change_Password.html">
+                        <span class="material-icons" aria-hidden="true">lock_reset</span>
+                        <span><strong>Change Password</strong><small>Find steps for updating your password</small></span>
+                        <span class="dashboard-card-arrow" aria-hidden="true">arrow_forward</span>
+                    </a>
+                </div>
+            </section>
+        </main>
         </section>
         <div class="overlay mobile-nav-overlay" id="overlay" aria-hidden="true"></div>
         </div>
