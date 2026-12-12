@@ -653,6 +653,94 @@ body.menu-open {
     font-size: 20px;
   }
 }
+
+body[data-theme="dark"] {
+  background-color: #202020;
+  color: #e5e7eb;
+  color-scheme: dark;
+}
+
+body[data-theme="dark"].profile-page {
+  background-color: #000000;
+  color: #e5e7eb;
+}
+
+body[data-theme="dark"] nav,
+body[data-theme="dark"] .main-page .sidebar,
+body[data-theme="dark"] .guide-heading {
+  background-color: #2d2d2d;
+  border-color: #374151;
+}
+
+body[data-theme="dark"] .guide-heading h2,
+body[data-theme="dark"] h1 > span,
+body[data-theme="dark"] .contact-card h3,
+body[data-theme="dark"] .office-emails h3,
+body[data-theme="dark"] .profile-layout > h3,
+body[data-theme="dark"] .profile-name {
+  color: #f3f4f6;
+}
+
+body[data-theme="dark"] nav p,
+body[data-theme="dark"] #studserv,
+body[data-theme="dark"] .clearance-guide > p,
+body[data-theme="dark"] .step-heading p,
+body[data-theme="dark"] .step-content p,
+body[data-theme="dark"] .guide-note {
+  color: #cbd5e1;
+}
+
+body[data-theme="dark"] .hov {
+  color: #e5e7eb;
+}
+
+body[data-theme="dark"] .hov:hover,
+body[data-theme="dark"] .hov[aria-current="page"],
+body[data-theme="dark"] .hov:active {
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .contact-card,
+body[data-theme="dark"] .profile-card,
+body[data-theme="dark"] .guide-step {
+  background-color: #2d2d2d;
+  border-color: #374151;
+  color: #e5e7eb;
+}
+
+body[data-theme="dark"] .profile-summary dd,
+body[data-theme="dark"] .detail-fields dd,
+body[data-theme="dark"] .step-heading h2,
+body[data-theme="dark"] .step-arrow {
+  color: #e5e7eb;
+}
+
+body[data-theme="dark"] .profile-tabs,
+body[data-theme="dark"] .profile-divider,
+body[data-theme="dark"] .office-emails,
+body[data-theme="dark"] .profile-note {
+  border-color: #374151;
+}
+
+body[data-theme="dark"] .profile-tab,
+body[data-theme="dark"] .profile-program,
+body[data-theme="dark"] .profile-campus,
+body[data-theme="dark"] .profile-status,
+body[data-theme="dark"] .profile-note,
+body[data-theme="dark"] .summary-fields dt,
+body[data-theme="dark"] .detail-fields dt {
+  color: #aab6c5;
+}
+
+body[data-theme="dark"] .mobile-nav-toggle,
+body[data-theme="dark"] .theme-toggle {
+  color: #e5e7eb;
+}
+
+body[data-theme="dark"] .theme-toggle:hover,
+body[data-theme="dark"] .theme-toggle:focus-visible {
+  background-color: #374151;
+}
 /* ONLINE CLEARANCE GUIDE */
 
 .clearance-guide {
