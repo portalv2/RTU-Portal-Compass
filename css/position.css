@@ -257,9 +257,11 @@ nav p {
   position: sticky;
   top: 0;
   display: flex;
-  align-items: center;
-  height: 76px;
-  padding: 12px 44px;
+  flex-direction: column;
+  align-items: stretch;
+  height: auto;
+  min-height: 76px;
+  padding: 8px 44px 10px;
   border-bottom: 1px solid #e1e7ef;
   background: #ffffff;
   box-shadow: 0 3px 12px rgba(25, 45, 70, 0.04);
@@ -268,6 +270,25 @@ nav p {
 .guide-heading-title {
   width: 100%;
   gap: 14px;
+  flex: 0 0 50px;
+}
+
+.maintenance-notice {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 38px;
+  color: #67521d;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.maintenance-notice-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  fill: #b28a24;
 }
 
 .guide-heading h2 {
@@ -470,6 +491,7 @@ body[data-theme="dark"] .sidebar-actions {
 body[data-theme="dark"] h1 > span,
 body[data-theme="dark"] .guide-heading h2,
 body[data-theme="dark"] .guide-page-icon,
+body[data-theme="dark"] .maintenance-notice,
 body[data-theme="dark"] .clearance-guide > h1,
 body[data-theme="dark"] .step-heading h2,
 body[data-theme="dark"] .profile-layout > h3,
@@ -608,6 +630,11 @@ body[data-theme="dark"] .profile-tab[aria-selected="true"] {
   body:not(.main-page) > .guide-heading {
     padding-right: 12px;
     padding-left: 10px;
+  }
+
+  body:not(.main-page) .maintenance-notice {
+    margin-left: 34px;
+    font-size: 11px;
   }
 
   body:not(.main-page) .guide-heading h2 {
