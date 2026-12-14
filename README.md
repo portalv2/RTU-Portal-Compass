@@ -1,4 +1,5 @@
 # RTU Portal Compass
+
 RTU Portal Compass is a student-made guide that helps students find their way around the RTU student portal. The existing portal can be confusing, especially for first-time users and for tasks that span several offices, so Portal Compass breaks those tasks into clear, step-by-step instructions. Its sections cover Accounts Receivable, Enrollment Support, Student Services, and Utilities where each task is a short card that expands into a step, so students can follow along at their own pace.
 
 Reference to be guided
