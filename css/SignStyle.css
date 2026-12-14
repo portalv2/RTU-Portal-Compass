@@ -67,13 +67,20 @@
 		}
 		button:hover { background: #204da9; }
 		.form-message { margin: -12px 0 18px; color: #b42318; font-size: .9rem; }
+		.form-message.success { color: #16794a; }
 		button:disabled { opacity: .7; cursor: wait; }
+		.back-link { display: block; margin-top: 20px; text-align: center; font-size: .9rem; }
+		[hidden] { display: none !important; }
 		@media (max-width: 760px) {
 			body {
 				grid-template-columns: minmax(0, 1fr);
 				grid-template-rows: auto auto;
 				align-content: center;
 				justify-items: center;
+			}
+			#logo,
+			h2 {
+				display: none;
 			}
 			.card {
 				grid-column: 1;
