@@ -11,6 +11,10 @@
 ### PRESENTATION:
 [Canva](https://canva.link/rtu-portal-compass)
 
+### FLOWCHART:
+[FLOWCHART Diagram](Flowchart.png)
+
+
 ## STACK USED:
 FRONTEND: HTML, CSS, AND JAVASCRIPT <br>
 BACKEND: Supabase Auth and Data API <br>
@@ -23,9 +27,6 @@ EXTERNAL SERVICES: Supabase, esm.sh CDN, Google Fonts <br>
 - Individual Evaluation Report
 - online Clearance Request
 - Change Own Password
-
-### FLOWCHART:
-[FLOWCHART Diagram](Flowchart.png)
 
 
 <h2> Portal Reference Guide: </h2>
