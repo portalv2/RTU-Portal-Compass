@@ -18,7 +18,7 @@ EXTERNAL SERVICES: Supabase, esm.sh CDN, Google Fonts <br>
 - Change Own Password
 
 ## FLOWCHART:
-[FLOWCHART Diagram] (Flowchart.png)
+[FLOWCHART Diagram](Flowchart.png)
 
 Reference to be guided
 <img width="1106" height="781" alt="image" src="https://github.com/user-attachments/assets/01a036ba-518d-4aaa-8aea-021b04b8be4a" />
