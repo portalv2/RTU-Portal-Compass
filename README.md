@@ -5,6 +5,9 @@
 ### DOCUMENTATION:
 [Documentation](https://github.com/portalv2/RTU-Portal-Compass/blob/fc6d6b61d4c5d837ccd2076781956dcb21a2ab0c/Documentation.md)
 
+### PROJECT VIDEO:
+[Google Drive](https://drive.google.com/file/d/1MUR29b88_7eB1uKT3xKXUpjOVoi3c966/view?usp=sharing)
+
 ## STACK USED:
 FRONTEND: HTML, CSS, AND JAVASCRIPT <br>
 BACKEND: Supabase Auth and Data API <br>
