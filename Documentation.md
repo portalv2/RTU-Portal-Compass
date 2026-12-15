@@ -95,7 +95,7 @@ RTU Portal Compass is currently locally supported and not yet accessible online.
 https://github.com/portalv2/RTU-Portal-Compass <br> 
 • The main repository of RTU Portal Compass. It holds the full source code: the HTML pages, stylesheets, JavaScript modules, images and project files.  <br>
 
-## 7.2 API Documentation
+### 7.2 API Documentation
 **Supabase Database (Project Endpoint)**:  <br>
 https://lvmeffwqhddvgcbrerhi.supabase.co <br>
 • The hosted Supabase project that serves as the system’s backend. It provides authentication and the database tables profile_details and Academic_Details.  <br>
@@ -108,7 +108,7 @@ https://github.com/portalv2/RTU-Portal-Compass/blob/main/javascript/supabase-cli
 https://lvmeffwqhddvgcbrerhi.supabase.co <br>
 • The hosted Supabase project that serves as the system’s backend. It provides authentication and the database tables profile_details and Academic_Details.  <br>
 
-## 7.3 Other supporting system documents
+### 7.3 Other supporting system documents
 **RTU Student Portal**:  <br>
 https://rtu.campus-erp.com/Student/Login.php <br>
 • The official RTU student portal that Portal Compass provides guidance for.  <br>
