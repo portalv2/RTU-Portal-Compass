@@ -2,10 +2,10 @@
 
 **RTU Portal Compass** is a student-made guide that helps students find their way around the RTU student portal. The existing portal can be confusing, especially for first-time users and for tasks that span several offices, so Portal Compass breaks those tasks into clear, step-by-step instructions. Its sections cover Accounts Receivable, Enrollment Support, Student Services, and Utilities where each task is a short card that expands into a step, so students can follow along at their own pace.
 
-## DOCUMENTATION:
+### DOCUMENTATION:
 [Documentation](https://github.com/portalv2/RTU-Portal-Compass/blob/fc6d6b61d4c5d837ccd2076781956dcb21a2ab0c/Documentation.md)
 
-### STACK USED:
+## STACK USED:
 FRONTEND: HTML, CSS, AND JAVASCRIPT <br>
 BACKEND: Supabase Auth and Data API <br>
 DATABASE: Supabase PostgreSQL <br>
@@ -18,7 +18,7 @@ EXTERNAL SERVICES: Supabase, esm.sh CDN, Google Fonts <br>
 - online Clearance Request
 - Change Own Password
 
-## FLOWCHART:
+### FLOWCHART:
 [FLOWCHART Diagram](Flowchart.png)
 
 
