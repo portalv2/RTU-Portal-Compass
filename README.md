@@ -8,6 +8,9 @@
 ### PROJECT VIDEO:
 [Google Drive](https://drive.google.com/file/d/1MUR29b88_7eB1uKT3xKXUpjOVoi3c966/view?usp=sharing)
 
+### PRESENTATION:
+[Canva](https://canva.link/rtu-portal-compass)
+
 ## STACK USED:
 FRONTEND: HTML, CSS, AND JAVASCRIPT <br>
 BACKEND: Supabase Auth and Data API <br>
