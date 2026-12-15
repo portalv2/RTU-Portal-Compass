@@ -16,7 +16,10 @@ EXTERNAL SERVICES: Supabase, esm.sh CDN, Google Fonts <br>
 - Individual Evaluation Report
 - online Clearance Request
 - Change Own Password
-  
+
+## FLOWCHART:
+[FLOWCHART Diagram] (https://github.com/portalv2/RTU-Portal-Compass/blob/9fe86576ab2113ab5e4778c21d7938bb38fb58ff/Flowchart.png)
+
 Reference to be guided
 <img width="1106" height="781" alt="image" src="https://github.com/user-attachments/assets/01a036ba-518d-4aaa-8aea-021b04b8be4a" />
 <img width="1918" height="892" alt="image" src="https://github.com/user-attachments/assets/8a5b7594-9bbb-4c5e-b01b-951b2826a5e4" />
